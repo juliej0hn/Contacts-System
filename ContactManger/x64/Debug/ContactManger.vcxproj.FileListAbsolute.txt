@@ -1,0 +1,9 @@
+C:\Users\Julie\source\repos\ContactManger\ContactManger\x64\Debug\ContactManger.vcxproj.AssemblyReference.cache
+C:\Users\Julie\source\repos\ContactManger\ContactManger\x64\Debug\ContactManger.MyForm.resources
+C:\Users\Julie\source\repos\ContactManger\ContactManger\x64\Debug\ContactManger.vcxproj.GenerateResource.cache
+C:\Users\Julie\Desktop\Desktop\ContactManger\ContactManger\x64\Debug\ContactManger.vcxproj.AssemblyReference.cache
+C:\Users\Julie\Desktop\Desktop\ContactManger\ContactManger\x64\Debug\ContactManger.MyForm.resources
+C:\Users\Julie\Desktop\Desktop\ContactManger\ContactManger\x64\Debug\ContactManger.vcxproj.GenerateResource.cache
+C:\Users\Julie\Desktop\Desktop\ContactManger - Copy\ContactManger\x64\Debug\ContactManger.vcxproj.AssemblyReference.cache
+C:\Users\Julie\Desktop\Desktop\ContactManger - Copy\ContactManger\x64\Debug\ContactManger.MyForm.resources
+C:\Users\Julie\Desktop\Desktop\ContactManger - Copy\ContactManger\x64\Debug\ContactManger.vcxproj.GenerateResource.cache
